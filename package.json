@@ -1,0 +1,31 @@
+{
+  "name": "web-select-skill",
+  "version": "1.0.0",
+  "description": "网页元素采集工具，支持点选和框选模式，提供管理后台和数据分析功能",
+  "main": "server/index.js",
+  "scripts": {
+    "build:bookmarklet": "node tools/embed_bookmarklet.js",
+    "start:server": "node server/index.js",
+    "start": "npm run build:bookmarklet && npm run start:server",
+    "test": "node tests/test_extractor_exporter.js",
+    "clean": "rimraf storage/images/*",
+    "dev": "npm run build:bookmarklet && npm run start:server"
+  },
+  "dependencies": {
+    "terser": "^5.46.1",
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "multer": "^1.4.5-lts.1"
+  },
+  "devDependencies": {
+    "rimraf": "^5.0.5"
+  },
+  "keywords": [
+    "web",
+    "scraping",
+    "bookmarklet",
+    "extractor"
+  ],
+  "author": "Web Select Skill Team",
+  "license": "MIT"
+}
